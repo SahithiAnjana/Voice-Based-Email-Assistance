@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<style>
+ *{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f5f5f5;
+color:#333;
+transition:.4s;
+}
+
+header{
+position:fixed;
+top:0;
+width:100%;
+background:#222;
+padding:15px;
+z-index:100;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+max-width:1200px;
+margin:auto;
+}
+
+.logo{
+color:#00c3ff;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav li{
+margin-left:25px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+}
+
+nav a:hover{
+color:#00c3ff;
+}
+
+#themeBtn{
+background:none;
+border:none;
+font-size:22px;
+cursor:pointer;
+color:white;
+}
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+.hero img{
+width:180px;
+height:180px;
+border-radius:50%;
+margin-bottom:20px;
+}
+
+.hero h1{
+font-size:50px;
+}
+
+.hero span{
+color:#00aaff;
+}
+
+.hero p{
+margin:20px;
+font-size:22px;
+}
+
+.hero button{
+padding:12px 25px;
+background:#00aaff;
+border:none;
+color:white;
+font-size:18px;
+cursor:pointer;
+border-radius:5px;
+}
+
+section{
+padding:90px 10%;
+}
+
+section h2{
+text-align:center;
+margin-bottom:30px;
+font-size:36px;
+}
+
+.skills,.projects{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+}
+
+.card,.project{
+background:white;
+padding:25px;
+width:220px;
+text-align:center;
+border-radius:10px;
+box-shadow:0 5px 10px rgba(0,0,0,.2);
+transition:.3s;
+}
+
+.card:hover,.project:hover{
+transform:translateY(-10px);
+}
+
+form{
+max-width:500px;
+margin:auto;
+display:flex;
+flex-direction:column;
+}
+
+input,textarea{
+padding:12px;
+margin:10px 0;
+font-size:16px;
+}
+
+textarea{
+height:120px;
+}
+
+form button{
+padding:12px;
+background:#00aaff;
+border:none;
+color:white;
+cursor:pointer;
+}
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+/* Dark Mode */
+
+.dark{
+background:#121212;
+color:white;
+}
+
+.dark .card,
+.dark .project{
+background:#1f1f1f;
+color:white;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <h2 class="logo">MyPortfolio</h2>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button id="themeBtn">🌙</button>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+
+    <img src="https://via.placeholder.com/180" alt="Profile">
+
+    <h1>Hello, I'm <span>Pedapati Sahithi Anjana</span></h1>
+
+    <p>Web Developer | Student | Designer</p>
+
+    <a href="#projects">
+        <button>View Projects</button>
+    </a>
+
+</section>
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<p>
+I am passionate about web development and enjoy building modern,
+responsive websites using HTML, CSS, and JavaScript.
+</p>
+
+</section>
+
+<section id="skills">
+
+<h2>Skills</h2>
+
+<div class="skills">
+
+<div class="card">HTML</div>
+<div class="card">CSS</div>
+<div class="card">JavaScript</div>
+<div class="card">React</div>
+<div class="card">Python</div>
+<div class="card">Java</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="projects">
+
+<div class="project">
+<h3>Tic Tac Toe</h3>
+<p>Classic two-player game.</p>
+</div>
+
+<div class="project">
+<h3>Memory Game</h3>
+<p>Card matching game with animations.</p>
+</div>
+
+<div class="project">
+<h3>Netflix Clone</h3>
+<p>Responsive movie streaming homepage.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact</h2>
+
+<form>
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Email">
+
+<textarea placeholder="Message"></textarea>
+
+<button>Send</button>
+
+</form>
+
+</section>
+
+<footer>
+
+<p>© 2026 Sahithi Anjana Pedapati | Portfolio Website</p>
+
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
